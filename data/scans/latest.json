@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-02T23:45:01+00:00",
+  "scanned_at": "2026-12-03T23:24:13+00:00",
   "strategies": [
     {
       "strategy": "favorites",
@@ -14,19 +14,19 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 82008,
-        "trade_signals": 1338,
-        "pass_signals": 80670,
-        "settled": 1253,
+        "total_signals": 82087,
+        "trade_signals": 1343,
+        "pass_signals": 80744,
+        "settled": 1258,
         "open_trades": 85,
-        "wins": 1156,
-        "losses": 97,
-        "win_rate": 0.922585794094174,
-        "paper_pnl": 62.81999999999999
+        "wins": 1160,
+        "losses": 98,
+        "win_rate": 0.9220985691573926,
+        "paper_pnl": 62.64999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC0310-B1.079",
+          "ticker": "KXEURUSD-26DEC0410-B1.087",
           "action": "BUY_NO",
           "series": "KXEURUSD",
           "mid": 0.06,
@@ -34,7 +34,7 @@
           "reason": "Favorite NO: mid 0.060 <= 0.10"
         },
         {
-          "ticker": "KXEURUSD-26DEC0310-B1.089",
+          "ticker": "KXEURUSD-26DEC0410-B1.077",
           "action": "BUY_NO",
           "series": "KXEURUSD",
           "mid": 0.07,
@@ -56,19 +56,19 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 82040,
-        "trade_signals": 1341,
-        "pass_signals": 80699,
-        "settled": 1253,
+        "total_signals": 82119,
+        "trade_signals": 1346,
+        "pass_signals": 80773,
+        "settled": 1258,
         "open_trades": 88,
-        "wins": 1156,
-        "losses": 97,
-        "win_rate": 0.922585794094174,
-        "paper_pnl": 62.81999999999999
+        "wins": 1160,
+        "losses": 98,
+        "win_rate": 0.9220985691573926,
+        "paper_pnl": 62.64999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC0310-B1.081",
+          "ticker": "KXEURUSD-26DEC0410-B1.085",
           "action": "BUY_NO",
           "series": "KXEURUSD",
           "mid": 0.135,
@@ -76,20 +76,20 @@
           "reason": "Favorite NO: mid 0.135 <= 0.30"
         },
         {
-          "ticker": "KXEURUSD-26DEC0310-B1.087",
+          "ticker": "KXEURUSD-26DEC0410-B1.079",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.16,
-          "edge": 0.33999999999999997,
-          "reason": "Favorite NO: mid 0.160 <= 0.30"
+          "mid": 0.165,
+          "edge": 0.33499999999999996,
+          "reason": "Favorite NO: mid 0.165 <= 0.30"
         },
         {
-          "ticker": "KXEURUSD-26DEC0310-B1.083",
+          "ticker": "KXEURUSD-26DEC0410-B1.083",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.245,
-          "edge": 0.255,
-          "reason": "Favorite NO: mid 0.245 <= 0.30"
+          "mid": 0.24,
+          "edge": 0.26,
+          "reason": "Favorite NO: mid 0.240 <= 0.30"
         }
       ]
     }
