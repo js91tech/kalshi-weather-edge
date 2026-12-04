@@ -1,79 +1,61 @@
 {
-  "scanned_at": "2026-12-04T11:37:11+00:00",
+  "scanned_at": "2026-12-04T20:14:07+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 31,
-      "trade_signals": 1,
-      "pass_signals": 30,
+      "markets_scored": 48,
+      "trade_signals": 0,
+      "pass_signals": 48,
       "settlements": {
-        "tickers_checked": 65,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "tickers_checked": 66,
+        "settlements_upserted": 6,
+        "signals_updated": 6
       },
       "errors": [],
       "stats": {
-        "total_signals": 82150,
-        "trade_signals": 1347,
-        "pass_signals": 80803,
-        "settled": 1258,
-        "open_trades": 89,
-        "wins": 1160,
-        "losses": 98,
-        "win_rate": 0.9220985691573926,
-        "paper_pnl": 62.64999999999999
+        "total_signals": 82214,
+        "trade_signals": 1348,
+        "pass_signals": 80866,
+        "settled": 1264,
+        "open_trades": 84,
+        "wins": 1165,
+        "losses": 99,
+        "win_rate": 0.9216772151898734,
+        "paper_pnl": 62.78999999999999
       },
-      "top_trades": [
-        {
-          "ticker": "KXNASDAQDUD-26DEC04H1600-T27610.99",
-          "action": "BUY_NO",
-          "series": "KXNASDAQDUD",
-          "mid": 0.085,
-          "edge": 0.415,
-          "reason": "Favorite NO: mid 0.085 <= 0.10"
-        }
-      ]
+      "top_trades": []
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 16,
-      "trade_signals": 1,
-      "pass_signals": 15,
+      "markets_scored": 33,
+      "trade_signals": 0,
+      "pass_signals": 33,
       "settlements": {
-        "tickers_checked": 66,
+        "tickers_checked": 60,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 82166,
+        "total_signals": 82247,
         "trade_signals": 1348,
-        "pass_signals": 80818,
-        "settled": 1258,
-        "open_trades": 90,
-        "wins": 1160,
-        "losses": 98,
-        "win_rate": 0.9220985691573926,
-        "paper_pnl": 62.64999999999999
+        "pass_signals": 80899,
+        "settled": 1264,
+        "open_trades": 84,
+        "wins": 1165,
+        "losses": 99,
+        "win_rate": 0.9216772151898734,
+        "paper_pnl": 62.78999999999999
       },
-      "top_trades": [
-        {
-          "ticker": "KXEURUSD-26DEC0410-B1.081",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.295,
-          "edge": 0.20500000000000002,
-          "reason": "Favorite NO: mid 0.295 <= 0.30"
-        }
-      ]
+      "top_trades": []
     }
   ],
   "alert": {
-    "ok": false,
+    "ok": true,
     "skipped": true,
-    "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "reason": "no signals above alert threshold",
+    "n": 0
   }
 }
