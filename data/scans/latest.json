@@ -1,87 +1,95 @@
 {
-  "scanned_at": "2026-12-10T08:02:00+00:00",
+  "scanned_at": "2026-12-11T01:47:31+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 31,
-      "trade_signals": 3,
-      "pass_signals": 28,
+      "markets_scored": 47,
+      "trade_signals": 2,
+      "pass_signals": 45,
       "settlements": {
-        "tickers_checked": 71,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "tickers_checked": 74,
+        "settlements_upserted": 13,
+        "signals_updated": 13
       },
       "errors": [],
       "stats": {
-        "total_signals": 83159,
-        "trade_signals": 1381,
-        "pass_signals": 81778,
-        "settled": 1286,
-        "open_trades": 95,
-        "wins": 1184,
-        "losses": 102,
-        "win_rate": 0.9206842923794712,
-        "paper_pnl": 63.22999999999999
+        "total_signals": 83222,
+        "trade_signals": 1384,
+        "pass_signals": 81838,
+        "settled": 1299,
+        "open_trades": 85,
+        "wins": 1196,
+        "losses": 103,
+        "win_rate": 0.9207082371054658,
+        "paper_pnl": 63.67999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXCPINDEX-26DEC10-T336.600",
+          "ticker": "KXEURUSD-26DEC1110-B1.083",
           "action": "BUY_NO",
-          "series": "KXCPINDEX",
-          "mid": 0.04,
-          "edge": 0.46,
-          "reason": "Favorite NO: mid 0.040 <= 0.10"
+          "series": "KXEURUSD",
+          "mid": 0.05,
+          "edge": 0.45,
+          "reason": "Favorite NO: mid 0.050 <= 0.10"
         },
         {
-          "ticker": "KXCPINDEX-26DEC10-T336.400",
+          "ticker": "KXEURUSD-26DEC1110-T1.07400",
           "action": "BUY_NO",
-          "series": "KXCPINDEX",
+          "series": "KXEURUSD",
           "mid": 0.08499999999999999,
           "edge": 0.41500000000000004,
           "reason": "Favorite NO: mid 0.085 <= 0.10"
-        },
-        {
-          "ticker": "KXEURUSD-26DEC1010-B1.091",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.1,
-          "edge": 0.4,
-          "reason": "Favorite NO: mid 0.100 <= 0.10"
         }
       ]
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 16,
-      "trade_signals": 1,
-      "pass_signals": 15,
+      "markets_scored": 32,
+      "trade_signals": 3,
+      "pass_signals": 29,
       "settlements": {
-        "tickers_checked": 72,
+        "tickers_checked": 64,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 83175,
-        "trade_signals": 1382,
-        "pass_signals": 81793,
-        "settled": 1286,
-        "open_trades": 96,
-        "wins": 1184,
-        "losses": 102,
-        "win_rate": 0.9206842923794712,
-        "paper_pnl": 63.22999999999999
+        "total_signals": 83254,
+        "trade_signals": 1387,
+        "pass_signals": 81867,
+        "settled": 1299,
+        "open_trades": 88,
+        "wins": 1196,
+        "losses": 103,
+        "win_rate": 0.9207082371054658,
+        "paper_pnl": 63.67999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC1010-B1.083",
+          "ticker": "KXEURUSD-26DEC1110-B1.081",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.12,
-          "edge": 0.38,
-          "reason": "Favorite NO: mid 0.120 <= 0.30"
+          "mid": 0.13,
+          "edge": 0.37,
+          "reason": "Favorite NO: mid 0.130 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1110-B1.075",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.16,
+          "edge": 0.33999999999999997,
+          "reason": "Favorite NO: mid 0.160 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1110-B1.079",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.265,
+          "edge": 0.235,
+          "reason": "Favorite NO: mid 0.265 <= 0.30"
         }
       ]
     }
@@ -90,6 +98,6 @@
     "ok": false,
     "skipped": true,
     "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "n": 3
   }
 }
