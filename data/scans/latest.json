@@ -1,71 +1,103 @@
 {
-  "scanned_at": "2026-12-16T07:51:28+00:00",
+  "scanned_at": "2026-12-16T18:37:24+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 31,
-      "trade_signals": 1,
-      "pass_signals": 30,
+      "markets_scored": 48,
+      "trade_signals": 3,
+      "pass_signals": 45,
       "settlements": {
-        "tickers_checked": 67,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "tickers_checked": 71,
+        "settlements_upserted": 9,
+        "signals_updated": 9
       },
       "errors": [],
       "stats": {
-        "total_signals": 83782,
-        "trade_signals": 1408,
-        "pass_signals": 82374,
-        "settled": 1317,
-        "open_trades": 91,
-        "wins": 1212,
-        "losses": 105,
-        "win_rate": 0.9202733485193622,
-        "paper_pnl": 64.27
+        "total_signals": 83846,
+        "trade_signals": 1412,
+        "pass_signals": 82434,
+        "settled": 1326,
+        "open_trades": 86,
+        "wins": 1220,
+        "losses": 106,
+        "win_rate": 0.9200603318250377,
+        "paper_pnl": 64.47999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC1610-B1.077",
+          "ticker": "KXEURUSD-26DEC1710-B1.075",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.08499999999999999,
-          "edge": 0.41500000000000004,
-          "reason": "Favorite NO: mid 0.085 <= 0.10"
+          "mid": 0.035,
+          "edge": 0.46499999999999997,
+          "reason": "Favorite NO: mid 0.035 <= 0.10"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1710-B1.073",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.06,
+          "edge": 0.44,
+          "reason": "Favorite NO: mid 0.060 <= 0.10"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1710-B1.061",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.08,
+          "edge": 0.42,
+          "reason": "Favorite NO: mid 0.080 <= 0.10"
         }
       ]
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 16,
-      "trade_signals": 1,
-      "pass_signals": 15,
+      "markets_scored": 33,
+      "trade_signals": 3,
+      "pass_signals": 30,
       "settlements": {
-        "tickers_checked": 68,
+        "tickers_checked": 65,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 83798,
-        "trade_signals": 1409,
-        "pass_signals": 82389,
-        "settled": 1317,
-        "open_trades": 92,
-        "wins": 1212,
-        "losses": 105,
-        "win_rate": 0.9202733485193622,
-        "paper_pnl": 64.27
+        "total_signals": 83879,
+        "trade_signals": 1415,
+        "pass_signals": 82464,
+        "settled": 1326,
+        "open_trades": 89,
+        "wins": 1220,
+        "losses": 106,
+        "win_rate": 0.9200603318250377,
+        "paper_pnl": 64.47999999999999
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC1610-B1.075",
+          "ticker": "KXEURUSD-26DEC1710-T1.06000",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.27,
-          "edge": 0.22999999999999998,
-          "reason": "Favorite NO: mid 0.270 <= 0.30"
+          "mid": 0.09,
+          "edge": 0.41000000000000003,
+          "reason": "Favorite NO: mid 0.090 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1710-B1.071",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.1,
+          "edge": 0.4,
+          "reason": "Favorite NO: mid 0.100 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1710-B1.063",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.12,
+          "edge": 0.38,
+          "reason": "Favorite NO: mid 0.120 <= 0.30"
         }
       ]
     }
@@ -74,6 +106,6 @@
     "ok": false,
     "skipped": true,
     "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "n": 3
   }
 }
