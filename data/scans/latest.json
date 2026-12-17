@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-17T13:57:19+00:00",
+  "scanned_at": "2026-12-17T18:50:32+00:00",
   "strategies": [
     {
       "strategy": "favorites",
@@ -8,46 +8,46 @@
       "trade_signals": 3,
       "pass_signals": 45,
       "settlements": {
-        "tickers_checked": 71,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "tickers_checked": 74,
+        "settlements_upserted": 11,
+        "signals_updated": 11
       },
       "errors": [],
       "stats": {
-        "total_signals": 84053,
-        "trade_signals": 1421,
-        "pass_signals": 82632,
-        "settled": 1326,
-        "open_trades": 95,
-        "wins": 1220,
-        "losses": 106,
-        "win_rate": 0.9200603318250377,
-        "paper_pnl": 64.47999999999999
+        "total_signals": 84134,
+        "trade_signals": 1424,
+        "pass_signals": 82710,
+        "settled": 1337,
+        "open_trades": 87,
+        "wins": 1230,
+        "losses": 107,
+        "win_rate": 0.9199700822737472,
+        "paper_pnl": 65.05
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC1710-B1.077",
+          "ticker": "KXEURUSD-26DEC1810-B1.065",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.07,
-          "edge": 0.43,
-          "reason": "Favorite NO: mid 0.070 <= 0.10"
+          "mid": 0.055,
+          "edge": 0.445,
+          "reason": "Favorite NO: mid 0.055 <= 0.10"
         },
         {
-          "ticker": "KXEURUSD-26DEC1710-B1.079",
+          "ticker": "KXEURUSD-26DEC1810-B1.077",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.075,
-          "edge": 0.425,
-          "reason": "Favorite NO: mid 0.075 <= 0.10"
+          "mid": 0.065,
+          "edge": 0.435,
+          "reason": "Favorite NO: mid 0.065 <= 0.10"
         },
         {
-          "ticker": "KXAAAGASD-26DEC18-3.3700",
+          "ticker": "KXEURUSD-26DEC1810-B1.067",
           "action": "BUY_NO",
-          "series": "KXAAAGASD",
-          "mid": 0.08499999999999999,
-          "edge": 0.41500000000000004,
-          "reason": "Favorite NO: mid 0.085 <= 0.10"
+          "series": "KXEURUSD",
+          "mid": 0.1,
+          "edge": 0.4,
+          "reason": "Favorite NO: mid 0.100 <= 0.10"
         }
       ]
     },
@@ -55,26 +55,51 @@
       "strategy": "high_profit",
       "run_id": 3,
       "markets_scored": 33,
-      "trade_signals": 0,
-      "pass_signals": 33,
+      "trade_signals": 3,
+      "pass_signals": 30,
       "settlements": {
-        "tickers_checked": 71,
+        "tickers_checked": 66,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 84086,
-        "trade_signals": 1421,
-        "pass_signals": 82665,
-        "settled": 1326,
-        "open_trades": 95,
-        "wins": 1220,
-        "losses": 106,
-        "win_rate": 0.9200603318250377,
-        "paper_pnl": 64.47999999999999
+        "total_signals": 84167,
+        "trade_signals": 1427,
+        "pass_signals": 82740,
+        "settled": 1337,
+        "open_trades": 90,
+        "wins": 1230,
+        "losses": 107,
+        "win_rate": 0.9199700822737472,
+        "paper_pnl": 65.05
       },
-      "top_trades": []
+      "top_trades": [
+        {
+          "ticker": "KXEURUSD-26DEC1810-B1.075",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.12,
+          "edge": 0.38,
+          "reason": "Favorite NO: mid 0.120 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1810-B1.069",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.155,
+          "edge": 0.345,
+          "reason": "Favorite NO: mid 0.155 <= 0.30"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC1810-B1.073",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.165,
+          "edge": 0.33499999999999996,
+          "reason": "Favorite NO: mid 0.165 <= 0.30"
+        }
+      ]
     }
   ],
   "alert": {
