@@ -1,12 +1,12 @@
 {
-  "scanned_at": "2026-12-19T01:57:15+00:00",
+  "scanned_at": "2026-12-19T07:29:27+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 47,
+      "markets_scored": 31,
       "trade_signals": 0,
-      "pass_signals": 47,
+      "pass_signals": 31,
       "settlements": {
         "tickers_checked": 59,
         "settlements_upserted": 0,
@@ -14,9 +14,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 84660,
+        "total_signals": 84723,
         "trade_signals": 1429,
-        "pass_signals": 83231,
+        "pass_signals": 83294,
         "settled": 1346,
         "open_trades": 83,
         "wins": 1238,
@@ -29,9 +29,9 @@
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 32,
+      "markets_scored": 16,
       "trade_signals": 0,
-      "pass_signals": 32,
+      "pass_signals": 16,
       "settlements": {
         "tickers_checked": 59,
         "settlements_upserted": 0,
@@ -39,9 +39,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 84692,
+        "total_signals": 84739,
         "trade_signals": 1429,
-        "pass_signals": 83263,
+        "pass_signals": 83310,
         "settled": 1346,
         "open_trades": 83,
         "wins": 1238,
