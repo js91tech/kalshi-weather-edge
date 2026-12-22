@@ -1,24 +1,24 @@
 {
-  "scanned_at": "2026-12-22T01:42:43+00:00",
+  "scanned_at": "2026-12-22T08:24:04+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 47,
+      "markets_scored": 31,
       "trade_signals": 0,
-      "pass_signals": 47,
+      "pass_signals": 31,
       "settlements": {
-        "tickers_checked": 65,
+        "tickers_checked": 67,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 85690,
-        "trade_signals": 1445,
-        "pass_signals": 84245,
+        "total_signals": 85753,
+        "trade_signals": 1447,
+        "pass_signals": 84306,
         "settled": 1356,
-        "open_trades": 89,
+        "open_trades": 91,
         "wins": 1246,
         "losses": 110,
         "win_rate": 0.9188790560471977,
@@ -29,21 +29,21 @@
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 32,
-      "trade_signals": 2,
-      "pass_signals": 30,
+      "markets_scored": 16,
+      "trade_signals": 1,
+      "pass_signals": 15,
       "settlements": {
-        "tickers_checked": 67,
+        "tickers_checked": 68,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 85722,
-        "trade_signals": 1447,
-        "pass_signals": 84275,
+        "total_signals": 85769,
+        "trade_signals": 1448,
+        "pass_signals": 84321,
         "settled": 1356,
-        "open_trades": 91,
+        "open_trades": 92,
         "wins": 1246,
         "losses": 110,
         "win_rate": 0.9188790560471977,
@@ -51,20 +51,12 @@
       },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC2210-B1.071",
+          "ticker": "KXNASDAQDUD-26DEC22H1600-T27897.92",
           "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.18,
-          "edge": 0.32,
-          "reason": "Favorite NO: mid 0.180 <= 0.30"
-        },
-        {
-          "ticker": "KXEURUSD-26DEC2210-B1.069",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.185,
-          "edge": 0.315,
-          "reason": "Favorite NO: mid 0.185 <= 0.30"
+          "series": "KXNASDAQDUD",
+          "mid": 0.16,
+          "edge": 0.33999999999999997,
+          "reason": "Favorite NO: mid 0.160 <= 0.25"
         }
       ]
     }
@@ -73,6 +65,6 @@
     "ok": false,
     "skipped": true,
     "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 2
+    "n": 1
   }
 }
