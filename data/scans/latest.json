@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-22T21:37:59+00:00",
+  "scanned_at": "2026-12-23T01:56:54+00:00",
   "strategies": [
     {
       "strategy": "favorites",
@@ -8,17 +8,17 @@
       "trade_signals": 0,
       "pass_signals": 47,
       "settlements": {
-        "tickers_checked": 66,
+        "tickers_checked": 68,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 85897,
-        "trade_signals": 1454,
-        "pass_signals": 84443,
+        "total_signals": 85976,
+        "trade_signals": 1456,
+        "pass_signals": 84520,
         "settled": 1364,
-        "open_trades": 90,
+        "open_trades": 92,
         "wins": 1253,
         "losses": 111,
         "win_rate": 0.9186217008797654,
@@ -30,8 +30,8 @@
       "strategy": "high_profit",
       "run_id": 3,
       "markets_scored": 32,
-      "trade_signals": 2,
-      "pass_signals": 30,
+      "trade_signals": 0,
+      "pass_signals": 32,
       "settlements": {
         "tickers_checked": 68,
         "settlements_upserted": 0,
@@ -39,9 +39,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 85929,
+        "total_signals": 86008,
         "trade_signals": 1456,
-        "pass_signals": 84473,
+        "pass_signals": 84552,
         "settled": 1364,
         "open_trades": 92,
         "wins": 1253,
@@ -49,30 +49,13 @@
         "win_rate": 0.9186217008797654,
         "paper_pnl": 64.52
       },
-      "top_trades": [
-        {
-          "ticker": "KXEURUSD-26DEC2310-B1.071",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.20500000000000002,
-          "edge": 0.295,
-          "reason": "Favorite NO: mid 0.205 <= 0.30"
-        },
-        {
-          "ticker": "KXEURUSD-26DEC2310-B1.069",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.20500000000000002,
-          "edge": 0.295,
-          "reason": "Favorite NO: mid 0.205 <= 0.30"
-        }
-      ]
+      "top_trades": []
     }
   ],
   "alert": {
-    "ok": false,
+    "ok": true,
     "skipped": true,
-    "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 2
+    "reason": "no signals above alert threshold",
+    "n": 0
   }
 }
