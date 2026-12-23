@@ -1,62 +1,12 @@
 {
-  "scanned_at": "2026-12-23T15:55:41+00:00",
+  "scanned_at": "2026-12-23T21:01:37+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 48,
-      "trade_signals": 3,
-      "pass_signals": 45,
-      "settlements": {
-        "tickers_checked": 70,
-        "settlements_upserted": 8,
-        "signals_updated": 8
-      },
-      "errors": [],
-      "stats": {
-        "total_signals": 86103,
-        "trade_signals": 1459,
-        "pass_signals": 84644,
-        "settled": 1373,
-        "open_trades": 86,
-        "wins": 1261,
-        "losses": 112,
-        "win_rate": 0.9184268026219956,
-        "paper_pnl": 64.88
-      },
-      "top_trades": [
-        {
-          "ticker": "KXEURUSD-26DEC2410-B1.073",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.05,
-          "edge": 0.45,
-          "reason": "Favorite NO: mid 0.050 <= 0.10"
-        },
-        {
-          "ticker": "KXEURUSD-26DEC2410-B1.061",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.06,
-          "edge": 0.44,
-          "reason": "Favorite NO: mid 0.060 <= 0.10"
-        },
-        {
-          "ticker": "KXAAAGASD-26DEC24-3.3650",
-          "action": "BUY_NO",
-          "series": "KXAAAGASD",
-          "mid": 0.065,
-          "edge": 0.435,
-          "reason": "Favorite NO: mid 0.065 <= 0.10"
-        }
-      ]
-    },
-    {
-      "strategy": "high_profit",
-      "run_id": 3,
-      "markets_scored": 33,
-      "trade_signals": 3,
-      "pass_signals": 30,
+      "markets_scored": 47,
+      "trade_signals": 0,
+      "pass_signals": 47,
       "settlements": {
         "tickers_checked": 65,
         "settlements_upserted": 0,
@@ -64,9 +14,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 86136,
+        "total_signals": 86183,
         "trade_signals": 1462,
-        "pass_signals": 84674,
+        "pass_signals": 84721,
         "settled": 1373,
         "open_trades": 89,
         "wins": 1261,
@@ -74,30 +24,47 @@
         "win_rate": 0.9184268026219956,
         "paper_pnl": 64.88
       },
+      "top_trades": []
+    },
+    {
+      "strategy": "high_profit",
+      "run_id": 3,
+      "markets_scored": 32,
+      "trade_signals": 2,
+      "pass_signals": 30,
+      "settlements": {
+        "tickers_checked": 67,
+        "settlements_upserted": 0,
+        "signals_updated": 0
+      },
+      "errors": [],
+      "stats": {
+        "total_signals": 86215,
+        "trade_signals": 1464,
+        "pass_signals": 84751,
+        "settled": 1373,
+        "open_trades": 91,
+        "wins": 1261,
+        "losses": 112,
+        "win_rate": 0.9184268026219956,
+        "paper_pnl": 64.88
+      },
       "top_trades": [
         {
-          "ticker": "KXEURUSD-26DEC2410-B1.071",
+          "ticker": "KXEURUSD-26DEC2410-B1.065",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.10500000000000001,
-          "edge": 0.395,
-          "reason": "Favorite NO: mid 0.105 <= 0.30"
+          "mid": 0.16,
+          "edge": 0.33999999999999997,
+          "reason": "Favorite NO: mid 0.160 <= 0.30"
         },
         {
-          "ticker": "KXEURUSD-26DEC2410-B1.063",
+          "ticker": "KXEURUSD-26DEC2410-B1.067",
           "action": "BUY_NO",
           "series": "KXEURUSD",
-          "mid": 0.11000000000000001,
-          "edge": 0.39,
-          "reason": "Favorite NO: mid 0.110 <= 0.30"
-        },
-        {
-          "ticker": "KXEURUSD-26DEC2410-B1.069",
-          "action": "BUY_NO",
-          "series": "KXEURUSD",
-          "mid": 0.17,
-          "edge": 0.32999999999999996,
-          "reason": "Favorite NO: mid 0.170 <= 0.30"
+          "mid": 0.21,
+          "edge": 0.29000000000000004,
+          "reason": "Favorite NO: mid 0.210 <= 0.30"
         }
       ]
     }
@@ -106,6 +73,6 @@
     "ok": false,
     "skipped": true,
     "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 3
+    "n": 2
   }
 }
