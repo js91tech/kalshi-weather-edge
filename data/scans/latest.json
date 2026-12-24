@@ -1,53 +1,53 @@
 {
-  "scanned_at": "2026-12-24T08:12:50+00:00",
+  "scanned_at": "2026-12-24T15:49:21+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 31,
+      "markets_scored": 33,
       "trade_signals": 0,
-      "pass_signals": 31,
+      "pass_signals": 33,
       "settlements": {
         "tickers_checked": 68,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "settlements_upserted": 9,
+        "signals_updated": 9
       },
       "errors": [],
       "stats": {
-        "total_signals": 86325,
+        "total_signals": 86374,
         "trade_signals": 1465,
-        "pass_signals": 84860,
-        "settled": 1373,
-        "open_trades": 92,
-        "wins": 1261,
-        "losses": 112,
-        "win_rate": 0.9184268026219956,
-        "paper_pnl": 64.88
+        "pass_signals": 84909,
+        "settled": 1382,
+        "open_trades": 83,
+        "wins": 1269,
+        "losses": 113,
+        "win_rate": 0.9182344428364689,
+        "paper_pnl": 65.10999999999999
       },
       "top_trades": []
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 16,
+      "markets_scored": 18,
       "trade_signals": 0,
-      "pass_signals": 16,
+      "pass_signals": 18,
       "settlements": {
-        "tickers_checked": 68,
+        "tickers_checked": 59,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86341,
+        "total_signals": 86392,
         "trade_signals": 1465,
-        "pass_signals": 84876,
-        "settled": 1373,
-        "open_trades": 92,
-        "wins": 1261,
-        "losses": 112,
-        "win_rate": 0.9184268026219956,
-        "paper_pnl": 64.88
+        "pass_signals": 84927,
+        "settled": 1382,
+        "open_trades": 83,
+        "wins": 1269,
+        "losses": 113,
+        "win_rate": 0.9182344428364689,
+        "paper_pnl": 65.10999999999999
       },
       "top_trades": []
     }
