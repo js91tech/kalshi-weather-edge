@@ -1,49 +1,58 @@
 {
-  "scanned_at": "2026-12-24T15:49:21+00:00",
+  "scanned_at": "2026-12-24T20:59:36+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 33,
-      "trade_signals": 0,
-      "pass_signals": 33,
+      "markets_scored": 32,
+      "trade_signals": 1,
+      "pass_signals": 31,
       "settlements": {
-        "tickers_checked": 68,
-        "settlements_upserted": 9,
-        "signals_updated": 9
-      },
-      "errors": [],
-      "stats": {
-        "total_signals": 86374,
-        "trade_signals": 1465,
-        "pass_signals": 84909,
-        "settled": 1382,
-        "open_trades": 83,
-        "wins": 1269,
-        "losses": 113,
-        "win_rate": 0.9182344428364689,
-        "paper_pnl": 65.10999999999999
-      },
-      "top_trades": []
-    },
-    {
-      "strategy": "high_profit",
-      "run_id": 3,
-      "markets_scored": 18,
-      "trade_signals": 0,
-      "pass_signals": 18,
-      "settlements": {
-        "tickers_checked": 59,
+        "tickers_checked": 60,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86392,
-        "trade_signals": 1465,
-        "pass_signals": 84927,
+        "total_signals": 86424,
+        "trade_signals": 1466,
+        "pass_signals": 84958,
         "settled": 1382,
-        "open_trades": 83,
+        "open_trades": 84,
+        "wins": 1269,
+        "losses": 113,
+        "win_rate": 0.9182344428364689,
+        "paper_pnl": 65.10999999999999
+      },
+      "top_trades": [
+        {
+          "ticker": "KXAAAGASD-26DEC25-3.3500",
+          "action": "BUY_NO",
+          "series": "KXAAAGASD",
+          "mid": 0.08499999999999999,
+          "edge": 0.41500000000000004,
+          "reason": "Favorite NO: mid 0.085 <= 0.10"
+        }
+      ]
+    },
+    {
+      "strategy": "high_profit",
+      "run_id": 3,
+      "markets_scored": 17,
+      "trade_signals": 0,
+      "pass_signals": 17,
+      "settlements": {
+        "tickers_checked": 60,
+        "settlements_upserted": 0,
+        "signals_updated": 0
+      },
+      "errors": [],
+      "stats": {
+        "total_signals": 86441,
+        "trade_signals": 1466,
+        "pass_signals": 84975,
+        "settled": 1382,
+        "open_trades": 84,
         "wins": 1269,
         "losses": 113,
         "win_rate": 0.9182344428364689,
@@ -53,9 +62,9 @@
     }
   ],
   "alert": {
-    "ok": true,
+    "ok": false,
     "skipped": true,
-    "reason": "no signals above alert threshold",
-    "n": 0
+    "reason": "ALERT_WEBHOOK_URL not set",
+    "n": 1
   }
 }
