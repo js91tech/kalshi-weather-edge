@@ -1,49 +1,58 @@
 {
-  "scanned_at": "2026-12-25T07:53:09+00:00",
+  "scanned_at": "2026-12-25T15:26:19+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 15,
-      "trade_signals": 0,
-      "pass_signals": 15,
+      "markets_scored": 32,
+      "trade_signals": 1,
+      "pass_signals": 31,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 61,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86505,
-        "trade_signals": 1466,
-        "pass_signals": 85039,
+        "total_signals": 86537,
+        "trade_signals": 1467,
+        "pass_signals": 85070,
         "settled": 1382,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1269,
         "losses": 113,
         "win_rate": 0.9182344428364689,
         "paper_pnl": 65.10999999999999
       },
-      "top_trades": []
+      "top_trades": [
+        {
+          "ticker": "KXAAAGASD-26DEC26-3.3550",
+          "action": "BUY_NO",
+          "series": "KXAAAGASD",
+          "mid": 0.065,
+          "edge": 0.435,
+          "reason": "Favorite NO: mid 0.065 <= 0.10"
+        }
+      ]
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 0,
+      "markets_scored": 17,
       "trade_signals": 0,
-      "pass_signals": 0,
+      "pass_signals": 17,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 61,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86505,
-        "trade_signals": 1466,
-        "pass_signals": 85039,
+        "total_signals": 86554,
+        "trade_signals": 1467,
+        "pass_signals": 85087,
         "settled": 1382,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1269,
         "losses": 113,
         "win_rate": 0.9182344428364689,
@@ -53,9 +62,9 @@
     }
   ],
   "alert": {
-    "ok": true,
+    "ok": false,
     "skipped": true,
-    "reason": "no signals above alert threshold",
-    "n": 0
+    "reason": "ALERT_WEBHOOK_URL not set",
+    "n": 1
   }
 }
