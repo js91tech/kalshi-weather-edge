@@ -1,30 +1,39 @@
 {
-  "scanned_at": "2026-12-26T18:39:38+00:00",
+  "scanned_at": "2026-12-26T22:36:31+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
       "markets_scored": 33,
-      "trade_signals": 0,
-      "pass_signals": 33,
+      "trade_signals": 1,
+      "pass_signals": 32,
       "settlements": {
         "tickers_checked": 61,
-        "settlements_upserted": 1,
-        "signals_updated": 1
+        "settlements_upserted": 0,
+        "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86753,
-        "trade_signals": 1468,
-        "pass_signals": 85285,
+        "total_signals": 86804,
+        "trade_signals": 1469,
+        "pass_signals": 85335,
         "settled": 1384,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1271,
         "losses": 113,
         "win_rate": 0.9183526011560693,
         "paper_pnl": 65.27
       },
-      "top_trades": []
+      "top_trades": [
+        {
+          "ticker": "KXAAAGASD-26DEC27-3.3450",
+          "action": "BUY_NO",
+          "series": "KXAAAGASD",
+          "mid": 0.07500000000000001,
+          "edge": 0.425,
+          "reason": "Favorite NO: mid 0.075 <= 0.10"
+        }
+      ]
     },
     {
       "strategy": "high_profit",
@@ -33,17 +42,17 @@
       "trade_signals": 0,
       "pass_signals": 18,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 61,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86771,
-        "trade_signals": 1468,
-        "pass_signals": 85303,
+        "total_signals": 86822,
+        "trade_signals": 1469,
+        "pass_signals": 85353,
         "settled": 1384,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1271,
         "losses": 113,
         "win_rate": 0.9183526011560693,
@@ -53,9 +62,9 @@
     }
   ],
   "alert": {
-    "ok": true,
+    "ok": false,
     "skipped": true,
-    "reason": "no signals above alert threshold",
-    "n": 0
+    "reason": "ALERT_WEBHOOK_URL not set",
+    "n": 1
   }
 }
