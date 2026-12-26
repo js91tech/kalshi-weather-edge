@@ -1,39 +1,30 @@
 {
-  "scanned_at": "2026-12-26T13:57:46+00:00",
+  "scanned_at": "2026-12-26T18:39:38+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
       "markets_scored": 33,
-      "trade_signals": 1,
-      "pass_signals": 32,
+      "trade_signals": 0,
+      "pass_signals": 33,
       "settlements": {
         "tickers_checked": 61,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "settlements_upserted": 1,
+        "signals_updated": 1
       },
       "errors": [],
       "stats": {
-        "total_signals": 86702,
+        "total_signals": 86753,
         "trade_signals": 1468,
-        "pass_signals": 85234,
-        "settled": 1383,
-        "open_trades": 85,
-        "wins": 1270,
+        "pass_signals": 85285,
+        "settled": 1384,
+        "open_trades": 84,
+        "wins": 1271,
         "losses": 113,
-        "win_rate": 0.918293564714389,
-        "paper_pnl": 65.19999999999999
+        "win_rate": 0.9183526011560693,
+        "paper_pnl": 65.27
       },
-      "top_trades": [
-        {
-          "ticker": "KXAAAGASD-26DEC27-3.3350",
-          "action": "BUY_YES",
-          "series": "KXAAAGASD",
-          "mid": 0.925,
-          "edge": 0.42500000000000004,
-          "reason": "Favorite YES: mid 0.925 >= 0.90"
-        }
-      ]
+      "top_trades": []
     },
     {
       "strategy": "high_profit",
@@ -42,29 +33,29 @@
       "trade_signals": 0,
       "pass_signals": 18,
       "settlements": {
-        "tickers_checked": 61,
+        "tickers_checked": 60,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86720,
+        "total_signals": 86771,
         "trade_signals": 1468,
-        "pass_signals": 85252,
-        "settled": 1383,
-        "open_trades": 85,
-        "wins": 1270,
+        "pass_signals": 85303,
+        "settled": 1384,
+        "open_trades": 84,
+        "wins": 1271,
         "losses": 113,
-        "win_rate": 0.918293564714389,
-        "paper_pnl": 65.19999999999999
+        "win_rate": 0.9183526011560693,
+        "paper_pnl": 65.27
       },
       "top_trades": []
     }
   ],
   "alert": {
-    "ok": false,
+    "ok": true,
     "skipped": true,
-    "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "reason": "no signals above alert threshold",
+    "n": 0
   }
 }
