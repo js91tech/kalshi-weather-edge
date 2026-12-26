@@ -1,49 +1,58 @@
 {
-  "scanned_at": "2026-12-26T06:56:41+00:00",
+  "scanned_at": "2026-12-26T13:57:46+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 16,
-      "trade_signals": 0,
-      "pass_signals": 16,
+      "markets_scored": 33,
+      "trade_signals": 1,
+      "pass_signals": 32,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 61,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86668,
-        "trade_signals": 1467,
-        "pass_signals": 85201,
+        "total_signals": 86702,
+        "trade_signals": 1468,
+        "pass_signals": 85234,
         "settled": 1383,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1270,
         "losses": 113,
         "win_rate": 0.918293564714389,
         "paper_pnl": 65.19999999999999
       },
-      "top_trades": []
+      "top_trades": [
+        {
+          "ticker": "KXAAAGASD-26DEC27-3.3350",
+          "action": "BUY_YES",
+          "series": "KXAAAGASD",
+          "mid": 0.925,
+          "edge": 0.42500000000000004,
+          "reason": "Favorite YES: mid 0.925 >= 0.90"
+        }
+      ]
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 1,
+      "markets_scored": 18,
       "trade_signals": 0,
-      "pass_signals": 1,
+      "pass_signals": 18,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 61,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 86669,
-        "trade_signals": 1467,
-        "pass_signals": 85202,
+        "total_signals": 86720,
+        "trade_signals": 1468,
+        "pass_signals": 85252,
         "settled": 1383,
-        "open_trades": 84,
+        "open_trades": 85,
         "wins": 1270,
         "losses": 113,
         "win_rate": 0.918293564714389,
@@ -53,9 +62,9 @@
     }
   ],
   "alert": {
-    "ok": true,
+    "ok": false,
     "skipped": true,
-    "reason": "no signals above alert threshold",
-    "n": 0
+    "reason": "ALERT_WEBHOOK_URL not set",
+    "n": 1
   }
 }
