@@ -1,12 +1,12 @@
 {
-  "scanned_at": "2026-12-26T22:36:31+00:00",
+  "scanned_at": "2026-12-27T02:12:17+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
       "markets_scored": 33,
-      "trade_signals": 1,
-      "pass_signals": 32,
+      "trade_signals": 0,
+      "pass_signals": 33,
       "settlements": {
         "tickers_checked": 61,
         "settlements_upserted": 0,
@@ -14,9 +14,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 86804,
+        "total_signals": 86855,
         "trade_signals": 1469,
-        "pass_signals": 85335,
+        "pass_signals": 85386,
         "settled": 1384,
         "open_trades": 85,
         "wins": 1271,
@@ -24,16 +24,7 @@
         "win_rate": 0.9183526011560693,
         "paper_pnl": 65.27
       },
-      "top_trades": [
-        {
-          "ticker": "KXAAAGASD-26DEC27-3.3450",
-          "action": "BUY_NO",
-          "series": "KXAAAGASD",
-          "mid": 0.07500000000000001,
-          "edge": 0.425,
-          "reason": "Favorite NO: mid 0.075 <= 0.10"
-        }
-      ]
+      "top_trades": []
     },
     {
       "strategy": "high_profit",
@@ -48,9 +39,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 86822,
+        "total_signals": 86873,
         "trade_signals": 1469,
-        "pass_signals": 85353,
+        "pass_signals": 85404,
         "settled": 1384,
         "open_trades": 85,
         "wins": 1271,
@@ -62,9 +53,9 @@
     }
   ],
   "alert": {
-    "ok": false,
+    "ok": true,
     "skipped": true,
-    "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "reason": "no signals above alert threshold",
+    "n": 0
   }
 }
