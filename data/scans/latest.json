@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T20:52:53+00:00",
+  "scanned_at": "2026-12-28T00:31:59+00:00",
   "strategies": [
     {
       "strategy": "favorites",
@@ -14,9 +14,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 86974,
+        "total_signals": 87025,
         "trade_signals": 1469,
-        "pass_signals": 85505,
+        "pass_signals": 85556,
         "settled": 1386,
         "open_trades": 83,
         "wins": 1273,
@@ -39,9 +39,9 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 86992,
+        "total_signals": 87043,
         "trade_signals": 1469,
-        "pass_signals": 85523,
+        "pass_signals": 85574,
         "settled": 1386,
         "open_trades": 83,
         "wins": 1273,
