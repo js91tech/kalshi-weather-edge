@@ -1,61 +1,86 @@
 {
-  "scanned_at": "2026-12-30T11:03:37+00:00",
+  "scanned_at": "2026-12-30T18:38:36+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 31,
-      "trade_signals": 0,
-      "pass_signals": 31,
+      "markets_scored": 48,
+      "trade_signals": 3,
+      "pass_signals": 45,
       "settlements": {
-        "tickers_checked": 67,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "tickers_checked": 70,
+        "settlements_upserted": 8,
+        "signals_updated": 8
       },
       "errors": [],
       "stats": {
-        "total_signals": 87537,
-        "trade_signals": 1486,
-        "pass_signals": 86051,
-        "settled": 1395,
-        "open_trades": 91,
-        "wins": 1281,
-        "losses": 114,
-        "win_rate": 0.9182795698924732,
-        "paper_pnl": 65.69
+        "total_signals": 87601,
+        "trade_signals": 1489,
+        "pass_signals": 86112,
+        "settled": 1403,
+        "open_trades": 86,
+        "wins": 1288,
+        "losses": 115,
+        "win_rate": 0.9180327868852459,
+        "paper_pnl": 65.99
       },
-      "top_trades": []
+      "top_trades": [
+        {
+          "ticker": "KXEURUSD-26DEC3110-B1.065",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.075,
+          "edge": 0.425,
+          "reason": "Favorite NO: mid 0.075 <= 0.10"
+        },
+        {
+          "ticker": "KXEURUSD-26DEC3110-B1.055",
+          "action": "BUY_NO",
+          "series": "KXEURUSD",
+          "mid": 0.075,
+          "edge": 0.425,
+          "reason": "Favorite NO: mid 0.075 <= 0.10"
+        },
+        {
+          "ticker": "KXAAAGASD-26DEC31-3.3450",
+          "action": "BUY_NO",
+          "series": "KXAAAGASD",
+          "mid": 0.08499999999999999,
+          "edge": 0.41500000000000004,
+          "reason": "Favorite NO: mid 0.085 <= 0.10"
+        }
+      ]
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 16,
+      "markets_scored": 33,
       "trade_signals": 0,
-      "pass_signals": 16,
+      "pass_signals": 33,
       "settlements": {
-        "tickers_checked": 67,
+        "tickers_checked": 62,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 87553,
-        "trade_signals": 1486,
-        "pass_signals": 86067,
-        "settled": 1395,
-        "open_trades": 91,
-        "wins": 1281,
-        "losses": 114,
-        "win_rate": 0.9182795698924732,
-        "paper_pnl": 65.69
+        "total_signals": 87634,
+        "trade_signals": 1489,
+        "pass_signals": 86145,
+        "settled": 1403,
+        "open_trades": 86,
+        "wins": 1288,
+        "losses": 115,
+        "win_rate": 0.9180327868852459,
+        "paper_pnl": 65.99
       },
       "top_trades": []
     }
   ],
   "alert": {
-    "ok": true,
+    "ok": false,
     "skipped": true,
-    "reason": "no signals above alert threshold",
-    "n": 0
+    "reason": "ALERT_WEBHOOK_URL not set",
+    "n": 3
   }
 }
