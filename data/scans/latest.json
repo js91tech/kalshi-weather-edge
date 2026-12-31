@@ -1,46 +1,12 @@
 {
-  "scanned_at": "2026-12-31T15:13:05+00:00",
+  "scanned_at": "2026-12-31T21:29:07+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 33,
-      "trade_signals": 1,
-      "pass_signals": 32,
-      "settlements": {
-        "tickers_checked": 67,
-        "settlements_upserted": 7,
-        "signals_updated": 7
-      },
-      "errors": [],
-      "stats": {
-        "total_signals": 87793,
-        "trade_signals": 1494,
-        "pass_signals": 86299,
-        "settled": 1410,
-        "open_trades": 84,
-        "wins": 1294,
-        "losses": 116,
-        "win_rate": 0.9177304964539007,
-        "paper_pnl": 66.03999999999999
-      },
-      "top_trades": [
-        {
-          "ticker": "KXAAAGASD-27JAN01-3.3450",
-          "action": "BUY_NO",
-          "series": "KXAAAGASD",
-          "mid": 0.065,
-          "edge": 0.435,
-          "reason": "Favorite NO: mid 0.065 <= 0.10"
-        }
-      ]
-    },
-    {
-      "strategy": "high_profit",
-      "run_id": 3,
-      "markets_scored": 18,
+      "markets_scored": 32,
       "trade_signals": 0,
-      "pass_signals": 18,
+      "pass_signals": 32,
       "settlements": {
         "tickers_checked": 60,
         "settlements_upserted": 0,
@@ -48,9 +14,34 @@
       },
       "errors": [],
       "stats": {
-        "total_signals": 87811,
+        "total_signals": 87843,
         "trade_signals": 1494,
-        "pass_signals": 86317,
+        "pass_signals": 86349,
+        "settled": 1410,
+        "open_trades": 84,
+        "wins": 1294,
+        "losses": 116,
+        "win_rate": 0.9177304964539007,
+        "paper_pnl": 66.03999999999999
+      },
+      "top_trades": []
+    },
+    {
+      "strategy": "high_profit",
+      "run_id": 3,
+      "markets_scored": 17,
+      "trade_signals": 0,
+      "pass_signals": 17,
+      "settlements": {
+        "tickers_checked": 60,
+        "settlements_upserted": 0,
+        "signals_updated": 0
+      },
+      "errors": [],
+      "stats": {
+        "total_signals": 87860,
+        "trade_signals": 1494,
+        "pass_signals": 86366,
         "settled": 1410,
         "open_trades": 84,
         "wins": 1294,
@@ -62,9 +53,9 @@
     }
   ],
   "alert": {
-    "ok": false,
+    "ok": true,
     "skipped": true,
-    "reason": "ALERT_WEBHOOK_URL not set",
-    "n": 1
+    "reason": "no signals above alert threshold",
+    "n": 0
   }
 }
