@@ -1,53 +1,53 @@
 {
-  "scanned_at": "2027-01-01T09:37:46+00:00",
+  "scanned_at": "2027-01-01T17:54:42+00:00",
   "strategies": [
     {
       "strategy": "favorites",
       "run_id": 2,
-      "markets_scored": 15,
+      "markets_scored": 32,
       "trade_signals": 0,
-      "pass_signals": 15,
+      "pass_signals": 32,
       "settlements": {
         "tickers_checked": 60,
-        "settlements_upserted": 0,
-        "signals_updated": 0
+        "settlements_upserted": 1,
+        "signals_updated": 1
       },
       "errors": [],
       "stats": {
-        "total_signals": 87924,
+        "total_signals": 87956,
         "trade_signals": 1494,
-        "pass_signals": 86430,
-        "settled": 1410,
-        "open_trades": 84,
-        "wins": 1294,
+        "pass_signals": 86462,
+        "settled": 1411,
+        "open_trades": 83,
+        "wins": 1295,
         "losses": 116,
-        "win_rate": 0.9177304964539007,
-        "paper_pnl": 66.03999999999999
+        "win_rate": 0.9177888022678952,
+        "paper_pnl": 66.10999999999999
       },
       "top_trades": []
     },
     {
       "strategy": "high_profit",
       "run_id": 3,
-      "markets_scored": 0,
+      "markets_scored": 17,
       "trade_signals": 0,
-      "pass_signals": 0,
+      "pass_signals": 17,
       "settlements": {
-        "tickers_checked": 60,
+        "tickers_checked": 59,
         "settlements_upserted": 0,
         "signals_updated": 0
       },
       "errors": [],
       "stats": {
-        "total_signals": 87924,
+        "total_signals": 87973,
         "trade_signals": 1494,
-        "pass_signals": 86430,
-        "settled": 1410,
-        "open_trades": 84,
-        "wins": 1294,
+        "pass_signals": 86479,
+        "settled": 1411,
+        "open_trades": 83,
+        "wins": 1295,
         "losses": 116,
-        "win_rate": 0.9177304964539007,
-        "paper_pnl": 66.03999999999999
+        "win_rate": 0.9177888022678952,
+        "paper_pnl": 66.10999999999999
       },
       "top_trades": []
     }
